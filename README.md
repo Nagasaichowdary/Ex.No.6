@@ -1,4 +1,4 @@
-1# Ex.No.6 AI-Assisted Programming and Debugging
+# Ex.No.6 AI-Assisted Programming and Debugging
 
 # Date: 07-12-2026
 ## NAME : POPURI ADITYA NAGA SAI
